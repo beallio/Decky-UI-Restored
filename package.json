@@ -1,6 +1,10 @@
 {
   "name": "decky-steamachievements",
   "version": "0.2.7",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beallio/Decky-UI-Restored.git"
+  },
   "description": "Restores native Steam Deck interface behavior affected by Steam updates.",
   "type": "module",
   "scripts": {
